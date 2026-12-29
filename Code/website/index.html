@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Two Hands</title>
+</head>
+<body>
+<h1>Two Hands</h1>
+<p>
+<button id="connect">Connect robot</button>
+<button id="on">Motors on</button>
+<button id="hold">Stop moving</button>
+<button id="off">Motors off (arms will drop)</button>
+</p>
+<p>Robot: <b id="robot">not connected</b></p>
+<p id="message"></p>
+
+<h2>Camera</h2>
+<p>
+<button id="camera">Start camera</button>
+<label><input type="checkbox" id="follow"> Arms follow my hands</label>
+<select id="grip">
+<option value="cup">hand standing, for a cup</option>
+<option value="cloth">fingers down, for a cloth</option>
+</select>
+</p>
+<video id="video" width="480" height="360" muted playsinline hidden></video>
+<canvas id="picture" width="480" height="360" style="border:1px solid black"></canvas>
+<p id="seen">camera is off</p>
+
+<h2>Arms</h2>
+<canvas id="arms" width="760" height="360" style="border:1px solid black"></canvas>
+<p id="angles"></p>
+
+<h2>Tasks</h2>
+<p id="tasks"></p>
+<p>
+<button id="record">Record</button>
+<button id="play">Play recording</button>
+<span id="recorded">nothing recorded</span>
+</p>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
