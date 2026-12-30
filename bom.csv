@@ -1,0 +1,41 @@
+no,component,quantity needed,unit price (usd),total price (usd),product link
+1,STS3215 C018 servo 12V 30kg,12,25.83,309.98,https://mgsl.in/products/feetech-sts3215
+2,MG90S servo 180 degree,12,1.71,20.54,https://robocraze.com/products/mg90s-servo-motor
+3,ESP32 DevKit 30 pin,1,4.04,4.04,https://quartzcomponents.com/products/esp32-30-pin-development-board-with-wi-fi-and-bluetooth
+4,Serial bus servo adapter,1,4.83,4.83,https://hubtronics.in/bus-servo-adapter-a
+5,PCA9685 16 channel servo board,2,2.56,5.13,https://quartzcomponents.com/products/16-channel-12-bit-pwm-servo-driver-i2c-interface-pca9685-for-arduino-raspberry-pi
+6,XL4016 step down converter with display,2,2.37,4.74,https://quartzcomponents.com/products/xh-m404-xl4016-dc-dc-converter-with-display
+7,12V 20A power supply,1,8.22,8.22,https://hubtronics.in/12v-240w-smps
+8,USB webcam Logitech C270,1,21.48,21.48,https://www.amazon.in/dp/B008QS9J6Y
+9,12 way fuse box with minus bar,1,48.70,48.70,https://www.amazon.in/dp/B083Q8DRJB
+10,Blade fuse 5A,9,0.08,0.68,https://quartzcomponents.com/products/automotive-blade-fuse-5a
+11,Blade fuse 20A,1,0.05,0.05,https://quartzcomponents.com/products/automotive-blade-fuse-20a
+12,Inline blade fuse holder,1,0.53,0.53,https://hubtronics.in/waterproof-in-line-blade-fuse-holder
+13,Glass fuse 1A 5x20 mm,1,0.05,0.05,https://quartzcomponents.com/products/1a-glass-fuse-5x20mm
+14,Glass fuse holder 5x20 mm,1,0.15,0.15,https://quartzcomponents.com/products/fuse-holder-5x20mm
+15,12V 40A car relay 4 pin with socket,1,,,https://www.amazon.in/dp/B0CC27L8H9
+16,Emergency stop button,1,1.13,1.13,https://robocraze.com/products/lay37-emergency-stop-push-button-switch-440v
+17,1N4007 diode,1,0.02,0.02,https://quartzcomponents.com/products/1n4007-diode
+18,Capacitor 1000uF 25V,2,0.08,0.15,https://quartzcomponents.com/products/1000uf-25v-radial-electrolytic-capacitor-through-hole
+19,Power socket with switch and fuse,1,1.26,1.26,https://hubtronics.in/ac-08-modular-ac-socket
+20,3 pin power cord 10A,1,1.45,1.45,https://quartzcomponents.com/products/3-pin-power-supply-ac-extension-cord-power-cable-180v-to-240v-ac-10a
+21,Micro USB cable,1,0.34,0.34,https://quartzcomponents.com/products/raspberry-pi-cable-for-charging
+22,Servo extension cable 30 cm,12,0.61,7.37,https://quartzcomponents.com/products/safeconnect-high-current-22awg-servo-extension-cable-15cm-jr
+23,14AWG wire red,about 2 m,1.50,2.99,https://quartzcomponents.com/products/14awg-silicone-wire-red-1-meter-high-quality-ultra-flexible-for-battery-packs
+24,14AWG wire black,about 2 m,1.24,2.48,https://quartzcomponents.com/products/14awg-silicone-wire-black-1-meter-high-quality-ultra-flexible-for-battery-packs
+25,20AWG wire red,about 8 m,0.29,2.33,https://quartzcomponents.com/products/20awg-silicone-wire-red-1-meter-high-quality-ultra-flexible-for-battery-packs
+26,20AWG wire black,about 8 m,0.29,2.33,https://quartzcomponents.com/products/20awg-silicone-wire-black-1-meter-high-quality-ultra-flexible-for-battery-packs
+27,Jumper wires,as required,1.77,1.77,https://robocraze.com/products/jumper-wire-set-m2m-m2f-f2f-40-pcs-each
+28,Aluminium square tube 40x40x2 mm,430 mm,,,
+29,Steel rod 2 mm for the finger pins,28 pins,7.20,7.20,https://www.amazon.in/dp/B0F9XJ1MBQ
+30,Braided fishing line 0.4 mm,as required,3.22,3.22,https://www.amazon.in/dp/B0GRGMCH8P
+31,Elastic cord 1 mm,as required,1.07,1.07,https://www.amazon.in/dp/B0F389JZ85
+32,M2 x 6 screw,20,0.09,0.43,https://quartzcomponents.com/products/m2-x-6mm-pan-head-phillips-screw-pack-of-4
+33,M2 x 10 screw,10,0.10,0.29,https://quartzcomponents.com/products/m2-x-10mm-pan-head-phillips-screw-pack-of-4
+34,M3 x 8 screw,64,0.38,2.64,https://quartzcomponents.com/products/m3-x-8mm-hex-allen-socket-head-screwpack-of-10
+35,M3 x 12 screw,8,0.46,0.46,https://quartzcomponents.com/products/m3-x-10mm-hex-allen-socket-head-ss202-screwpack-of-10
+36,M5 x 60 bolt with nut,6,,,
+37,M6 screw for the table,4,,,
+38,PLA filament 1 kg,2,9.10,18.20,https://quartzcomponents.com/products/3d-printing-filamentswhite
+39,3D printed parts,59,,,
+,TOTAL,,,486.25,
